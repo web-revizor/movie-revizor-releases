@@ -11,7 +11,13 @@
 
 ## Скріншоти
 
-Незабаром.
+| Сторінка фільму | Плеєр |
+|:---:|:---:|
+| <img src="screenshots/movie.jpg" alt="Сторінка фільму «Сінтел» на Android TV"> | <img src="screenshots/player.jpg" alt="Плеєр із кнопками керування, фільм Big Buck Bunny"> |
+
+<p align="center"><b>Плагіни</b><br><img src="screenshots/plugins.jpg" width="50%" alt="Вікно репозиторію з плагінами"></p>
+
+<sub>Кадри на скріншотах і картинці репозиторію: «Sintel» © copyright Blender Foundation | [www.sintel.org](https://durian.blender.org/sharing/); «Big Buck Bunny» (c) copyright 2008, Blender Foundation / [www.bigbuckbunny.org](https://peach.blender.org/about/). Ліцензія обох фільмів — [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); поверх кадрів показано інтерфейс застосунку.</sub>
 
 ## Можливості
 
@@ -79,6 +85,7 @@
 - Плагіни оновлюються у фоні; якщо нова версія не працює, лишається попередня
 - Повідомлення про оновлення і нові плагіни в підключених репозиторіях
 - Дані, які зберіг плагін, можна переглянути і видалити
+- Як написати власний плагін: [документація й приклади](https://github.com/web-revizor/movie-revizor-plugin-ts)
 
 ### Інтерфейс
 
@@ -126,4 +133,4 @@
 
 ---
 
-**English.** Movie and TV catalog with a player for Android TV, Android and Windows. The app hosts no video; sources are added through plugins. Continue watching, watched episodes, Android TV «Continue watching» row, torrent playback without saving to disk, sync between devices via Telegram, watching together on several devices, Telegram Mini App, plugins with per-plugin permissions. No ads or analytics. Ukrainian and English. [Download](https://github.com/web-revizor/movie-revizor-releases/releases/latest).
+**English.** Movie and TV catalog with a player for Android TV, Android and Windows. The app hosts no video; sources are added through plugins. Continue watching, watched episodes, Android TV «Continue watching» row, torrent playback without saving to disk, sync between devices via Telegram, watching together on several devices, Telegram Mini App, plugins with per-plugin permissions. No ads or analytics. Ukrainian and English. [Download](https://github.com/web-revizor/movie-revizor-releases/releases/latest) · [Plugin SDK](https://github.com/web-revizor/movie-revizor-plugin-ts).
